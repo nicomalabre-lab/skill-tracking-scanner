@@ -12,7 +12,7 @@ concurrency:
 jobs:
   source:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,7 +23,7 @@ jobs:
       - name: Sourcing bibliothèque publicitaire Meta
         env:
           META_ADLIB_TOKEN: ${{ secrets.META_ADLIB_TOKEN }}
-          SOURCE_MAX_ADD: '30'
+          SOURCE_MAX_ADD: '90'
         run: node source-meta.js
       - name: Commit
         run: |
