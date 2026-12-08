@@ -24,6 +24,7 @@ jobs:
         env:
           META_ADLIB_TOKEN: ${{ secrets.META_ADLIB_TOKEN }}
           SOURCE_MAX_ADD: '90'
+          META_KEYWORDS: 'livraison offerte,nouvelle collection,made in france,code promo,boutique en ligne,fabriqué en france,commandez,offre limitée,fabrication française,marque française,savoir-faire français,conçu en france,fait main,artisanal,éco-responsable,nouveauté,édition limitée,précommande,livraison gratuite,frais de port offerts,retours gratuits,idée cadeau,cadeau de noël,coffret cadeau'
         run: node source-meta.js
       - name: Commit
         run: |
