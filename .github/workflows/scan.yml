@@ -11,7 +11,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 360
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -25,7 +25,7 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run tracking scan
         env:
-          SCAN_CONCURRENCY: '4'
+          SCAN_CONCURRENCY: '6'
         run: node scan.js candidates.json
       - name: Commit results
         run: |
