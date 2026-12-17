@@ -425,7 +425,8 @@ function toRecord(res) {
   const def = consentDefaultFromDl(A.dl) || (A.page && A.page.consentDefault);
   const p = A.page || {};
   return {
-    name: res.name || host, host, url: res.url, err: res.err || null, deep: true,
+    name: res.name || host, host, url: res.url, deep: true,
+    err: res.err || ((!d.metaIds.length && !d.ga4Ids.length && !d.adVendors.length && !d.defects.length && !all.some(h => h.kind === 'gtm' || h.kind === 'gtag' || h.kind === 'analytics')) ? "Scan non concluant : je n'ai pas réussi à lire le tracking de ce site. Je l'analyse à la main." : null),
     ga4Fire: d.ga4Ids, uaFire: U(all.filter(h => h.kind === 'ua').map(h => h.id)), gcs: U((A.hits || []).filter(h => h.kind === 'ga4').map(h => h.gcs)),
     awGads: vendors.includes('Google Ads'), fbFire: d.metaIds, tt: vendors.includes('TikTok'), pin: vendors.includes('Pinterest'), snap: vendors.includes('Snapchat'), crit: vendors.includes('Criteo'),
     otherAds: vendors.filter(v => !['Google Ads', 'TikTok', 'Pinterest', 'Snapchat', 'Criteo'].includes(v)),

@@ -171,6 +171,14 @@ async function readJsonLd(page) {
   } catch (_) { return []; }
 }
 
+function friendlyErr(raw) {
+  const s = String(raw || '');
+  if (/ERR_NAME_NOT_RESOLVED|ENOTFOUND|getaddrinfo/i.test(s)) return "Adresse introuvable — vérifiez l'orthographe du domaine.";
+  if (/ERR_CERT|ERR_SSL|SSL|certificate/i.test(s)) return "Certificat SSL invalide sur ce site : scan impossible.";
+  if (/ERR_CONNECTION_REFUSED|ECONNREFUSED|ERR_CONNECTION_CLOSED|ERR_CONNECTION_RESET/i.test(s)) return "Le site a refusé la connexion au robot.";
+  if (/timeout|ERR_TIMED_OUT|ERR_CONNECTION_TIMED_OUT/i.test(s)) return "Le site met trop de temps à répondre : scan interrompu.";
+  return "Site injoignable par le robot : je l'analyse à la main.";
+}
 async function goto(s, url, wait = 4500) {
   let resp;
   try { resp = await s.page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 }); }
@@ -430,7 +438,7 @@ async function deepScan(browser, c, opts = {}) {
   await drain(A);
   res.phases.A = { err: errA, hits: A.hits, page: pA, cmp, bannerVisible, nReq: A.urls.length, dl: A.dl, payloads: A.payloads, jsonld: await readJsonLd(A.page) };
   await A.ctx.close();
-  if (errA && A.hits.length === 0) { res.err = errA; res.finishedAt = new Date().toISOString(); return res; }
+  if (errA && A.hits.length === 0) { res.err = friendlyErr(errA); res.finishedAt = new Date().toISOString(); return res; }
 
   // B — refus
   try {
