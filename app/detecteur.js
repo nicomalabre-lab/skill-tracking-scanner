@@ -2,6 +2,25 @@
 (() => {
   const CAL = 'https://calendly.com/nicomalabre/30min?utm_source=detecteur';
   const DOT = { rouge: 'r', orange: 'o' };
+  const PANNE_URL = {
+    META_PRECONSENT:'pixel-meta-avant-consentement', NO_CMP:'pixel-meta-avant-consentement',
+    ADS_PRECONSENT:'pixel-meta-avant-consentement', REFUSE_IGNORED:'pixel-meta-avant-consentement',
+    GA4_PRECONSENT:'google-analytics-avant-consentement', CONSENT_GRANTED_DEFAULT:'google-analytics-avant-consentement',
+    ANALYTICS_PRECONSENT:'google-analytics-avant-consentement',
+    CONSENT_MODE_MISSING:'consent-mode-v2-incomplet', CONSENT_V2_INCOMPLETE:'consent-mode-v2-incomplet',
+    CONSENT_MODE_BASIC:'consent-mode-v2-incomplet', CONSENT_UPDATE_MISSING:'consent-mode-v2-incomplet',
+    ACCEPT_NO_MEASURE:'tag-qui-ne-se-declenche-pas', ADD_TO_CART_MISSING:'tag-qui-ne-se-declenche-pas',
+    VIEW_ITEM_MISSING:'tag-qui-ne-se-declenche-pas', BEGIN_CHECKOUT_MISSING:'tag-qui-ne-se-declenche-pas',
+    DL_NOT_SENT:'tag-qui-ne-se-declenche-pas',
+    DOUBLE_GA4:'visites-comptees-deux-fois', DOUBLE_META:'visites-comptees-deux-fois',
+    EVENT_DUPLICATED:'evenements-ga4-en-double', META_DEDUP:'deduplication-pixel-capi',
+    ECOM_PARAMS:'valeur-achat-incoherente', DL_SCHEMA:'valeur-achat-incoherente',
+    DL_UA_FORMAT:'ancien-google-analytics-ua', LEGACY_UA:'ancien-google-analytics-ua',
+    CLICKID_STRIPPED:'gclid-perdu', GCLID_NOT_STORED:'gclid-perdu',
+    FBC_NOT_STORED:'correspondances-capi-faibles',
+    COOKIE_ITP:'tracking-cote-serveur-manquant', NO_SERVER_SIDE:'tracking-cote-serveur-manquant'
+    // REFUSE_BUTTON_MISSING, JSONLD_PRODUCT : pas de page dédiée → pas de lien (volontaire)
+  };
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const form = $('#st-form'), out = $('#st-out'), go = $('#st-go');
@@ -52,7 +71,7 @@
     out.innerHTML = `<div class="st-report" style="margin-top:18px">
       <div class="st-verdict ${n ? '' : 'ok'}"><div class="st-big">${n || 'OK'}</div><div><div class="st-vtitle">${esc(title)}</div><div class="st-vsub">${n ? 'Votre tracking perd de l’information. Voici où.' : 'Le détecteur ne voit pas les achats : cette partie se vérifie à la main.'}</div></div></div>
       ${d.outils.length ? `<div class="st-inv"><div class="st-inv-h">Ce que j’ai vu sur votre site</div><div class="st-chips">${d.outils.map(o => `<span class="st-chip">${esc(o)}</span>`).join('')}</div><div class="st-inv-sub">${d.cmp ? 'Consentement : ' + esc(d.cmp) : 'Aucun bandeau cookies détecté'}</div></div>` : ''}
-      ${shown.map(f => `<div class="lamp"><span class="dot ${DOT[f.color]}"></span><div><b>${esc(f.phrase)}</b></div></div>`).join('')}
+      ${shown.map(f => `<div class="lamp"><span class="dot ${DOT[f.color]}"></span><div><b>${esc(f.phrase)}</b>${f.code && PANNE_URL[f.code] ? `<a class="lamp-link" href="https://skilltracking.fr/pannes/${PANNE_URL[f.code]}/" target="_blank" rel="noopener">Comprendre cette panne →</a>` : ''}</div></div>`).join('')}
       ${hidden.map(f => `<div class="lamp blur-row" aria-hidden="true"><span class="dot ${DOT[f.color]}"></span><div><b>${esc(f.phrase.replace(/[A-Za-zÀ-ÿ]/g, 'x'))}</b></div></div>`).join('')}
       ${d.nOk ? `<div class="st-ok-head">Ce qui va bien : ${d.nOk} contrôle${d.nOk > 1 ? 's' : ''}</div>` : ''}
       <div class="leadbox">

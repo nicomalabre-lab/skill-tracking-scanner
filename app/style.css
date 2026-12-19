@@ -203,3 +203,5 @@ td a{color:var(--gold);text-decoration:none;font-size:13px}
 #toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(90px);background:#141414;color:#fff;border:1px solid rgba(245,197,24,.35);box-shadow:0 10px 34px rgba(0,0,0,.5),0 0 30px rgba(245,197,24,.12);padding:11px 18px;border-radius:999px;transition:transform .25s ease;font-size:14px;z-index:60}
 #toast{opacity:0;pointer-events:none}#toast.on{transform:translateX(-50%) translateY(0);opacity:1}
 @media(max-width:640px){.top .wrap{flex-wrap:wrap;height:auto;padding-top:12px;padding-bottom:8px;row-gap:6px}.tabs{margin-left:0;width:100%}.wm{font-size:16px}}
+.lamp-link{display:block;width:fit-content;margin-top:5px;color:var(--gold);font-size:13.5px;font-weight:600;text-decoration:none}
+.lamp-link:hover{text-decoration:underline}

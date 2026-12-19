@@ -218,7 +218,7 @@ function publicSummary(rec, token) {
     nRouge: ctl.filter(c => c.color === 'rouge').length, nOrange: ctl.filter(c => c.color === 'orange').length,
     nOk: ctl.filter(c => c.color === 'vert').length,
     // le verdict gratuit : les phrases, sans les preuves ni le calcul
-    feux: ctl.filter(c => c.color === 'rouge' || c.color === 'orange').map(c => ({ color: c.color, phrase: c.phrase })),
+    feux: ctl.filter(c => c.color === 'rouge' || c.color === 'orange').map(c => ({ color: c.color, phrase: c.phrase, code: c.code })),
     outils: [rec.platform, (rec.ga4Fire || []).length && 'Google Analytics 4', (rec.fbFire || []).length && 'Pixel Meta', rec.awGads && 'Google Ads', rec.tt && 'TikTok', rec.pin && 'Pinterest', ...(rec.otherAds || [])].filter(Boolean),
     cmp: rec.cmp && rec.cmp !== '?' ? rec.cmp : null, impactHigh: rec.impact ? rec.impact.high : 0
   };
