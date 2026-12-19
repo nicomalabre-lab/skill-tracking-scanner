@@ -221,9 +221,9 @@ const TXT = {
   refuse: /^\s*(tout refuser|refuser( tout| tous les cookies| les cookies)?|je refuse|continuer sans accepter|non,? merci|reject( all)?|decline( all)?|deny( all)?|refuse( all)?|n[’']?accepter que les (cookies )?(essentiels|nécessaires)|uniquement (les )?(cookies )?(nécessaires|essentiels)|accepter (uniquement )?les (cookies )?(essentiels|nécessaires))\s*$/i
 };
 
-async function detectCmp(page) {
+async function detectCmp(page, reSrc) {
   try {
-    return await page.evaluate(() => {
+    return await page.evaluate((reSrc) => {
       const w = window, h = document.documentElement.innerHTML, q = s => document.querySelector(s);
       // 1) SDK réellement actif / bandeau présent dans le DOM
       if (w.OneTrust || w.OptanonActiveGroups || q('#onetrust-banner-sdk, #onetrust-consent-sdk')) return 'OneTrust';
@@ -248,8 +248,25 @@ async function detectCmp(page) {
       if (/tarteaucitron/i.test(h)) return 'tarteaucitron';
       if (/usercentrics/i.test(h)) return 'Usercentrics';
       if (/consentmanager\.net/i.test(h)) return 'ConsentManager';
+      // 3) bandeau « maison » : un bouton « Tout accepter » visible, dans un contexte cookies/consentement
+      try {
+        const acc = new RegExp(reSrc, 'i');
+        const vis = el => { const r = el.getBoundingClientRect(); const cs = getComputedStyle(el); return r.width > 30 && r.height > 12 && cs.visibility !== 'hidden' && cs.display !== 'none' && +cs.opacity > 0.05; };
+        const btns = [...document.querySelectorAll('button,[role="button"],a,input[type="submit"],input[type="button"]')];
+        for (const b of btns) {
+          const t = ((b.innerText || b.value || b.getAttribute('aria-label') || '') + '').trim().replace(/\s+/g, ' ');
+          if (!t || t.length > 40 || !acc.test(t) || !vis(b)) continue;
+          // les boutons sont souvent dans leur propre <div> : on remonte jusqu'au bloc qui porte le texte,
+          // sans jamais aller jusqu'à la page entière (body, ou bloc de plus de 1500 caractères)
+          for (let p = b.parentElement, i = 0; p && p !== document.body && i < 6; p = p.parentElement, i++) {
+            const ctx = p.innerText || '';
+            if (ctx.length > 1500) break;
+            if (/cookie|consentement|consent|traceur|vie privée|rgpd/i.test(ctx)) return 'Bandeau cookies (personnalisé)';
+          }
+        }
+      } catch (_) {}
       return null;
-    });
+    }, reSrc);
   } catch (_) { return null; }
 }
 
@@ -415,7 +432,7 @@ async function deepScan(browser, c, opts = {}) {
   say('A', 'Lecture sans cookie, défilement de la page');
   await scroll(A.page);
   const pA = await readPage(A.page);
-  const cmp = await detectCmp(A.page);
+  const cmp = await detectCmp(A.page, TXT.accept.source);
   // le bandeau est-il réellement AFFICHÉ ? (sinon : géolocalisation hors UE probable → conclusions prudentes)
   let bannerVisible = null;
   if (cmp) {
