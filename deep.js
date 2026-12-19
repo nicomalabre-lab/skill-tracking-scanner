@@ -221,6 +221,11 @@ const TXT = {
   refuse: /^\s*(tout refuser|refuser( tout| tous les cookies| les cookies)?|je refuse|continuer sans accepter|non,? merci|reject( all)?|decline( all)?|deny( all)?|refuse( all)?|n[’']?accepter que les (cookies )?(essentiels|nécessaires)|uniquement (les )?(cookies )?(nécessaires|essentiels)|accepter (uniquement )?les (cookies )?(essentiels|nécessaires))\s*$/i
 };
 
+// Acceptation EXPLICITE de cookies (détection d'un bandeau maison) — volontairement plus strict
+// que TXT.accept : on exclut « ok », « d'accord », « j'ai compris », « agree » seuls, qui ne
+// prouvent pas un bandeau de consentement et pourraient masquer une vraie panne.
+const CMP_ACCEPT_STRICT = /^\s*(tout accepter|accepter (tout|et fermer|les cookies|tous les cookies)|j['\u2019]accepte( tout)?|tout autoriser|autoriser (tous les |les )?cookies|accept all( cookies)?|allow all( cookies)?)\s*!?\s*$/i;
+
 async function detectCmp(page, reSrc) {
   try {
     return await page.evaluate((reSrc) => {
@@ -432,7 +437,7 @@ async function deepScan(browser, c, opts = {}) {
   say('A', 'Lecture sans cookie, défilement de la page');
   await scroll(A.page);
   const pA = await readPage(A.page);
-  const cmp = await detectCmp(A.page, TXT.accept.source);
+  const cmp = await detectCmp(A.page, CMP_ACCEPT_STRICT.source);
   // le bandeau est-il réellement AFFICHÉ ? (sinon : géolocalisation hors UE probable → conclusions prudentes)
   let bannerVisible = null;
   if (cmp) {
