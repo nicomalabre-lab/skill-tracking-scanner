@@ -221,14 +221,17 @@ const TXT = {
   refuse: /^\s*(tout refuser|refuser( tout| tous les cookies| les cookies)?|je refuse|continuer sans accepter|non,? merci|reject( all)?|decline( all)?|deny( all)?|refuse( all)?|n[’']?accepter que les (cookies )?(essentiels|nécessaires)|uniquement (les )?(cookies )?(nécessaires|essentiels)|accepter (uniquement )?les (cookies )?(essentiels|nécessaires))\s*$/i
 };
 
-// Acceptation EXPLICITE de cookies (détection d'un bandeau maison) — volontairement plus strict
-// que TXT.accept : on exclut « ok », « d'accord », « j'ai compris », « agree » seuls, qui ne
-// prouvent pas un bandeau de consentement et pourraient masquer une vraie panne.
-const CMP_ACCEPT_STRICT = /^\s*(tout accepter|accepter (tout|et fermer|les cookies|tous les cookies)|j['\u2019]accepte( tout)?|tout autoriser|autoriser (tous les |les )?cookies|accept all( cookies)?|allow all( cookies)?)\s*!?\s*$/i;
+// Détection d'un bandeau « maison » : 3 niveaux de libellés (le CLIC, lui, garde TXT.accept / TXT.refuse).
+//  FORT   : libellé explicite de consentement → bandeau à lui seul
+//  MOYEN  : « Accepter », « Accept »… → bandeau seulement avec un bouton « Refuser » dans le même bloc
+//  FAIBLE : « OK », « D'accord », « J'ai compris » → jamais (pourrait masquer une vraie panne)
+const CMP_ACCEPT_STRONG = /^\s*(tout accepter|accepter (tout|et fermer|les cookies|tous les cookies)|j['\u2019]accepte( tout)?|tout autoriser|autoriser (tous les |les )?cookies|accept all( cookies)?|allow all( cookies)?)\s*!?\s*$/i;
+const CMP_ACCEPT_MEDIUM = /^\s*(accepter|accept|accept cookies|accepter & fermer)\s*!?\s*$/i;
+const CMP_REFUSE_ANY = /(tout refuser|refuser|je refuse|continuer sans|reject|decline|deny|non,? merci|n['\u2019]accepter que)/i;
 
-async function detectCmp(page, reSrc) {
+async function detectCmp(page, re) {
   try {
-    return await page.evaluate((reSrc) => {
+    return await page.evaluate((re) => {
       const w = window, h = document.documentElement.innerHTML, q = s => document.querySelector(s);
       // 1) SDK réellement actif / bandeau présent dans le DOM
       if (w.OneTrust || w.OptanonActiveGroups || q('#onetrust-banner-sdk, #onetrust-consent-sdk')) return 'OneTrust';
@@ -253,25 +256,30 @@ async function detectCmp(page, reSrc) {
       if (/tarteaucitron/i.test(h)) return 'tarteaucitron';
       if (/usercentrics/i.test(h)) return 'Usercentrics';
       if (/consentmanager\.net/i.test(h)) return 'ConsentManager';
-      // 3) bandeau « maison » : un bouton « Tout accepter » visible, dans un contexte cookies/consentement
+      // 3) bandeau « maison » : bouton d'acceptation visible, dans un contexte cookies/consentement
       try {
-        const acc = new RegExp(reSrc, 'i');
+        const strong = new RegExp(re.strong, 'i'), medium = new RegExp(re.medium, 'i'), refuse = new RegExp(re.refuse, 'i');
+        const BTN = 'button,[role="button"],a,input[type="submit"],input[type="button"]';
         const vis = el => { const r = el.getBoundingClientRect(); const cs = getComputedStyle(el); return r.width > 30 && r.height > 12 && cs.visibility !== 'hidden' && cs.display !== 'none' && +cs.opacity > 0.05; };
-        const btns = [...document.querySelectorAll('button,[role="button"],a,input[type="submit"],input[type="button"]')];
-        for (const b of btns) {
-          const t = ((b.innerText || b.value || b.getAttribute('aria-label') || '') + '').trim().replace(/\s+/g, ' ');
-          if (!t || t.length > 40 || !acc.test(t) || !vis(b)) continue;
+        const txt = el => ((el.innerText || el.value || el.getAttribute('aria-label') || '') + '').trim().replace(/\s+/g, ' ');
+        for (const b of document.querySelectorAll(BTN)) {
+          const t = txt(b);
+          if (!t || t.length > 40) continue;
+          const isStrong = strong.test(t);
+          if ((!isStrong && !medium.test(t)) || !vis(b)) continue;
           // les boutons sont souvent dans leur propre <div> : on remonte jusqu'au bloc qui porte le texte,
           // sans jamais aller jusqu'à la page entière (body, ou bloc de plus de 1500 caractères)
           for (let p = b.parentElement, i = 0; p && p !== document.body && i < 6; p = p.parentElement, i++) {
             const ctx = p.innerText || '';
             if (ctx.length > 1500) break;
-            if (/cookie|consentement|consent|traceur|vie privée|rgpd/i.test(ctx)) return 'Bandeau cookies (personnalisé)';
+            if (!/cookie|consentement|consent|traceur|vie privée|rgpd/i.test(ctx)) continue;
+            // MOYEN : il faut un vrai BOUTON « Refuser » (le mot « refuser » dans le texte ne suffit pas)
+            if (isStrong || [...p.querySelectorAll(BTN)].some(x => { const u = txt(x); return u.length <= 60 && refuse.test(u) && vis(x); })) return 'Bandeau cookies (personnalisé)';
           }
         }
       } catch (_) {}
       return null;
-    }, reSrc);
+    }, re);
   } catch (_) { return null; }
 }
 
@@ -437,7 +445,7 @@ async function deepScan(browser, c, opts = {}) {
   say('A', 'Lecture sans cookie, défilement de la page');
   await scroll(A.page);
   const pA = await readPage(A.page);
-  const cmp = await detectCmp(A.page, CMP_ACCEPT_STRICT.source);
+  const cmp = await detectCmp(A.page, { strong: CMP_ACCEPT_STRONG.source, medium: CMP_ACCEPT_MEDIUM.source, refuse: CMP_REFUSE_ANY.source });
   // le bandeau est-il réellement AFFICHÉ ? (sinon : géolocalisation hors UE probable → conclusions prudentes)
   let bannerVisible = null;
   if (cmp) {
