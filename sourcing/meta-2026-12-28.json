@@ -1,0 +1,1478 @@
+{
+ "date": "2026-12-28",
+ "keywords": [
+  "livraison offerte",
+  "nouvelle collection",
+  "made in france",
+  "code promo",
+  "boutique en ligne",
+  "fabriqué en france",
+  "commandez",
+  "offre limitée",
+  "fabrication française",
+  "marque française",
+  "savoir-faire français",
+  "conçu en france",
+  "fait main",
+  "artisanal",
+  "éco-responsable",
+  "nouveauté",
+  "édition limitée",
+  "précommande",
+  "livraison gratuite",
+  "frais de port offerts",
+  "retours gratuits",
+  "idée cadeau",
+  "cadeau de noël",
+  "coffret cadeau"
+ ],
+ "kept": [
+  {
+   "name": "Renault",
+   "url": "https://marketingplatform.google.com/",
+   "host": "ad.doubleclick.net",
+   "ads": 10,
+   "platform": "Magento",
+   "why": null,
+   "keywords": [
+    "boutique en ligne",
+    "conçu en france",
+    "nouveauté",
+    "idée cadeau"
+   ]
+  },
+  {
+   "name": "ARNT REAL",
+   "url": "https://us.arntreal.com/",
+   "host": "arntreal.com",
+   "ads": 3,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "précommande",
+    "cadeau de noël"
+   ]
+  },
+  {
+   "name": "Free Vibes",
+   "url": "https://freevibes.us/",
+   "host": "freevibes.fr",
+   "ads": 3,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "idée cadeau"
+   ]
+  },
+  {
+   "name": "Satyn",
+   "url": "https://us.satyn.fr/",
+   "host": "satyn.fr",
+   "ads": 2,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "offre limitée",
+    "édition limitée"
+   ]
+  },
+  {
+   "name": "Mademoiselle Éclat",
+   "url": "https://mademoiselle-eclat.com/",
+   "host": "mademoiselle-eclat.com",
+   "ads": 2,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "marque française"
+   ]
+  },
+  {
+   "name": "Pepin",
+   "url": "https://pepin-plantcare.com/",
+   "host": "pepinplantcare.com",
+   "ads": 2,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "fait main",
+    "coffret cadeau"
+   ]
+  },
+  {
+   "name": "Joybuy France",
+   "url": "https://www.joybuy.fr/",
+   "host": "m.joybuy.fr",
+   "ads": 2,
+   "platform": "Magento",
+   "why": null,
+   "keywords": [
+    "livraison gratuite",
+    "retours gratuits"
+   ]
+  },
+  {
+   "name": "Armagnac Delord",
+   "url": "https://www.armagnacdelord.com/",
+   "host": "armagnacdelord.com",
+   "ads": 2,
+   "platform": "WooCommerce",
+   "why": null,
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "GiFi",
+   "url": "https://www.gifi.fr/",
+   "host": "gifi.fr",
+   "ads": 1,
+   "platform": "Magento",
+   "why": null,
+   "keywords": [
+    "nouvelle collection"
+   ]
+  },
+  {
+   "name": "Krys",
+   "url": "https://www.krys.com/",
+   "host": "krys.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": null,
+   "keywords": [
+    "boutique en ligne"
+   ]
+  },
+  {
+   "name": "Italian Charms France",
+   "url": "https://en.italiancharms.fr/",
+   "host": "italiancharms.fr",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "fabriqué en france"
+   ]
+  },
+  {
+   "name": "Fromages Ermitage",
+   "url": "https://www.ermitage.com/",
+   "host": "ermitage.com",
+   "ads": 1,
+   "platform": "WooCommerce",
+   "why": null,
+   "keywords": [
+    "fabriqué en france"
+   ]
+  },
+  {
+   "name": "ABOUT YOU",
+   "url": "https://fr.aboutyou.ch/",
+   "host": "aboutyou.ch",
+   "ads": 1,
+   "platform": "Magento",
+   "why": null,
+   "keywords": [
+    "commandez"
+   ]
+  },
+  {
+   "name": "MR Menuiserie",
+   "url": "https://mr-menuiserie.fr/",
+   "host": "mr-menuiserie.fr",
+   "ads": 1,
+   "platform": "Magento",
+   "why": null,
+   "keywords": [
+    "offre limitée"
+   ]
+  },
+  {
+   "name": "Bultex",
+   "url": "https://bultex.fr/",
+   "host": "bultex.fr",
+   "ads": 1,
+   "platform": "Magento",
+   "why": null,
+   "keywords": [
+    "fabrication française"
+   ]
+  },
+  {
+   "name": "Maisondutemps",
+   "url": "https://maisondutemps-eu.com/",
+   "host": "maisondutemps.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "marque française"
+   ]
+  },
+  {
+   "name": "France BéBé",
+   "url": "https://www.francebebe.com/",
+   "host": "francebebe.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "savoir-faire français"
+   ]
+  },
+  {
+   "name": "Vogue France",
+   "url": "https://www.vogue.fr/",
+   "host": "vogue.fr",
+   "ads": 1,
+   "platform": "Magento",
+   "why": null,
+   "keywords": [
+    "savoir-faire français"
+   ]
+  },
+  {
+   "name": "Cheval Liberté",
+   "url": "https://chevalliberte.shop/",
+   "host": "chevalliberte.shop",
+   "ads": 1,
+   "platform": "PrestaShop",
+   "why": null,
+   "keywords": [
+    "savoir-faire français"
+   ]
+  },
+  {
+   "name": "Cervizen.france",
+   "url": "https://cervizen-paris.com/",
+   "host": "cervizen-shop.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "conçu en france"
+   ]
+  },
+  {
+   "name": "Lamier",
+   "url": "https://lelamier.com/",
+   "host": "lelamier.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "conçu en france"
+   ]
+  },
+  {
+   "name": "Eco-Worthy",
+   "url": "https://fr.eco-worthy.com/",
+   "host": "fr.eco-worthy.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "éco-responsable"
+   ]
+  },
+  {
+   "name": "Just4camper.fr",
+   "url": "https://www.just4camper.fr/",
+   "host": "just4camper.fr",
+   "ads": 1,
+   "platform": "PrestaShop",
+   "why": null,
+   "keywords": [
+    "éco-responsable"
+   ]
+  },
+  {
+   "name": "La Bouquinerie du Sart",
+   "url": "https://www.bouquineriedusart.com/",
+   "host": "librairiesolidaire.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": null,
+   "keywords": [
+    "nouveauté"
+   ]
+  },
+  {
+   "name": "Cousiots",
+   "url": "https://cousiots.com/",
+   "host": "cousiots.com",
+   "ads": 1,
+   "platform": "WooCommerce",
+   "why": null,
+   "keywords": [
+    "édition limitée"
+   ]
+  },
+  {
+   "name": "Tsugi",
+   "url": "https://boutique.so/",
+   "host": "boutique.so",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "précommande"
+   ]
+  },
+  {
+   "name": "Safir cards",
+   "url": "https://safircards.com/",
+   "host": "safircards.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "Quaerius",
+   "url": "https://www.quaerius.com/",
+   "host": "quaerius.com",
+   "ads": 1,
+   "platform": "PrestaShop",
+   "why": null,
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "Château Chasse-Spleen",
+   "url": "https://laboutique.chasse-spleen.com/",
+   "host": "laboutique.chasse-spleen.com",
+   "ads": 1,
+   "platform": "WooCommerce",
+   "why": null,
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "Distillerie des 4 Vallées",
+   "url": "https://www.lavandes.fr/",
+   "host": "lavandes.fr",
+   "ads": 1,
+   "platform": "WooCommerce",
+   "why": null,
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "Marcel Travel Posters",
+   "url": "https://marcel-travelposters.com/",
+   "host": "marcel-travelposters.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": null,
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "V and B",
+   "url": "https://www.vandb.fr/",
+   "host": "vandb.fr",
+   "ads": 1,
+   "platform": null,
+   "why": null,
+   "keywords": [
+    "cadeau de noël"
+   ]
+  },
+  {
+   "name": "Savonnerie artisanale du jura",
+   "url": "https://www.savondujura.fr/",
+   "host": "savondujura.fr",
+   "ads": 1,
+   "platform": "WooCommerce",
+   "why": null,
+   "keywords": [
+    "coffret cadeau"
+   ]
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Minigold Global",
+   "url": "https://minigold.shop/",
+   "host": "minigold.shop",
+   "ads": 10,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "code promo"
+   ]
+  },
+  {
+   "name": "ghd",
+   "url": "https://ghdhair.com/",
+   "host": "ghdhair.com",
+   "ads": 10,
+   "why": "HTTP 403",
+   "keywords": [
+    "nouveauté",
+    "édition limitée",
+    "cadeau de noël"
+   ]
+  },
+  {
+   "name": "Uber Eats",
+   "url": "https://ubereats.com/",
+   "host": "ubereats.com",
+   "ads": 9,
+   "why": "HTTP 403",
+   "keywords": [
+    "code promo"
+   ]
+  },
+  {
+   "name": "Supersonicz Money Transfer",
+   "url": "https://supersonicz.app.link/",
+   "host": "supersonicz.app.link",
+   "ads": 9,
+   "why": "HTTP 425",
+   "keywords": [
+    "code promo"
+   ]
+  },
+  {
+   "name": "Epodex - France",
+   "url": "https://www.epodex.com/",
+   "host": "epodex.com",
+   "ads": 7,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "made in france",
+    "fabriqué en france"
+   ]
+  },
+  {
+   "name": "Journal Bien-être",
+   "url": "https://eu.bonjourdrink.co/",
+   "host": "bonjourdrink.co",
+   "ads": 7,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "fabriqué en france",
+    "conçu en france"
+   ]
+  },
+  {
+   "name": "Castagna Cucine",
+   "url": "https://castagnacucine.it/",
+   "host": "castagnacucine.it",
+   "ads": 6,
+   "platform": "WooCommerce",
+   "why": "pas francophone",
+   "keywords": [
+    "artisanal"
+   ]
+  },
+  {
+   "name": "Typology",
+   "url": "https://us.typology.com/",
+   "host": "typology.com",
+   "ads": 6,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "édition limitée",
+    "cadeau de noël",
+    "coffret cadeau"
+   ]
+  },
+  {
+   "name": "John Guest France",
+   "url": "https://johnguest.com/",
+   "host": "johnguest.com",
+   "ads": 5,
+   "why": "HTTP 403",
+   "keywords": [
+    "conçu en france"
+   ]
+  },
+  {
+   "name": "Sasie Center Moto",
+   "url": "https://sasiecenter.com/",
+   "host": "sasiecenter.com",
+   "ads": 4,
+   "why": "HTTP 403",
+   "keywords": [
+    "boutique en ligne",
+    "livraison gratuite"
+   ]
+  },
+  {
+   "name": "Atelier Perceval",
+   "url": "https://couteau.com/",
+   "host": "couteau.com",
+   "ads": 4,
+   "why": "HTTP 403",
+   "keywords": [
+    "fabrication française"
+   ]
+  },
+  {
+   "name": "MR MARVIS",
+   "url": "https://mrmarvis.com/",
+   "host": "mrmarvis.com",
+   "ads": 4,
+   "why": "HTTP 403",
+   "keywords": [
+    "nouveauté",
+    "retours gratuits"
+   ]
+  },
+  {
+   "name": "Forza Horizon",
+   "url": "https://forza.net/",
+   "host": "forza.net",
+   "ads": 4,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "précommande"
+   ]
+  },
+  {
+   "name": "Materfrance",
+   "url": "https://materfrance.fr/",
+   "host": "materfrance.fr",
+   "ads": 3,
+   "why": "HTTP 403",
+   "keywords": [
+    "livraison offerte",
+    "commandez",
+    "marque française"
+   ]
+  },
+  {
+   "name": "Pandora",
+   "url": "https://fr.pandora.net/",
+   "host": "fr.pandora.net",
+   "ads": 3,
+   "why": "HTTP 403",
+   "keywords": [
+    "nouvelle collection"
+   ]
+  },
+  {
+   "name": "Splandidebiz réseautage",
+   "url": "https://splandidebiz.com/",
+   "host": "splandidebiz.com",
+   "ads": 3,
+   "why": "HTTP 403",
+   "keywords": [
+    "commandez"
+   ]
+  },
+  {
+   "name": "Chambrekids",
+   "url": "https://chambrekids.com/",
+   "host": "chambrekids.com",
+   "ads": 3,
+   "why": "HTTP 403",
+   "keywords": [
+    "fabrication française",
+    "savoir-faire français",
+    "éco-responsable"
+   ]
+  },
+  {
+   "name": "Nateo Concept",
+   "url": "https://nateoconcept.com/",
+   "host": "nateoconcept.com",
+   "ads": 3,
+   "why": "HTTP 403",
+   "keywords": [
+    "fabrication française",
+    "éco-responsable"
+   ]
+  },
+  {
+   "name": "Château Chasse-Spleen",
+   "url": "https://www.chasse-spleen.com/",
+   "host": "chasse-spleen.com",
+   "ads": 3,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "Holzkern",
+   "url": "https://holzkern.com/",
+   "host": "holzkern.com",
+   "ads": 3,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "idée cadeau",
+    "coffret cadeau"
+   ]
+  },
+  {
+   "name": "C-MonÉtiquette",
+   "url": "https://www.c-monetiquette.fr/",
+   "host": "c-monetiquette.fr",
+   "ads": 2,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "livraison offerte",
+    "livraison gratuite"
+   ]
+  },
+  {
+   "name": "Calzedonia",
+   "url": "https://calzedonia.com/",
+   "host": "calzedonia.com",
+   "ads": 2,
+   "why": "site injoignable",
+   "keywords": [
+    "nouvelle collection"
+   ]
+  },
+  {
+   "name": "Birkenstock",
+   "url": "https://birkenstock.com/",
+   "host": "birkenstock.com",
+   "ads": 2,
+   "why": "site injoignable",
+   "keywords": [
+    "nouvelle collection",
+    "cadeau de noël"
+   ]
+  },
+  {
+   "name": "Tape à l'oeil",
+   "url": "https://audience-api.wts-okube.com/",
+   "host": "audience-api.wts-okube.com",
+   "ads": 2,
+   "why": "HTTP 404",
+   "keywords": [
+    "boutique en ligne"
+   ]
+  },
+  {
+   "name": "Heuver Tyres",
+   "url": "https://www.heuver.fr/",
+   "host": "heuver.fr",
+   "ads": 2,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "boutique en ligne"
+   ]
+  },
+  {
+   "name": "E-teile.ch",
+   "url": "https://e-teile.ch/",
+   "host": "e-teile.ch",
+   "ads": 2,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "boutique en ligne"
+   ]
+  },
+  {
+   "name": "PastBook",
+   "url": "https://services.pastbook.com/",
+   "host": "moments.pastbook.com",
+   "ads": 2,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "commandez"
+   ]
+  },
+  {
+   "name": "Marjane",
+   "url": "https://marjane.ma/",
+   "host": "marjane.ma",
+   "ads": 2,
+   "why": "HTTP 403",
+   "keywords": [
+    "commandez",
+    "livraison gratuite"
+   ]
+  },
+  {
+   "name": "Atlas For Men",
+   "url": "https://atlasformen.fr/",
+   "host": "atlasformen.fr",
+   "ads": 2,
+   "why": "HTTP 403",
+   "keywords": [
+    "commandez",
+    "livraison gratuite"
+   ]
+  },
+  {
+   "name": "Carrefour",
+   "url": "https://carrefour.fr/",
+   "host": "carrefour.fr",
+   "ads": 2,
+   "why": "HTTP 403",
+   "keywords": [
+    "commandez"
+   ]
+  },
+  {
+   "name": "Nuance Audio",
+   "url": "https://nuanceaudio.com/",
+   "host": "nuanceaudio.com",
+   "ads": 2,
+   "why": "HTTP 403",
+   "keywords": [
+    "offre limitée"
+   ]
+  },
+  {
+   "name": "Notino",
+   "url": "https://notino.fr/",
+   "host": "notino.fr",
+   "ads": 2,
+   "why": "HTTP 403",
+   "keywords": [
+    "offre limitée"
+   ]
+  },
+  {
+   "name": "Studio Baby Star - Julie Photographe spécialisée Naissance Bébé & Grossesse",
+   "url": "https://www.studiobabystar.fr/",
+   "host": "studiobabystar.fr",
+   "ads": 2,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "offre limitée"
+   ]
+  },
+  {
+   "name": "Thibaut Louvet",
+   "url": "https://reploedge.com/",
+   "host": "reploedge.com",
+   "ads": 2,
+   "why": "HTTP 404",
+   "keywords": [
+    "savoir-faire français",
+    "précommande"
+   ]
+  },
+  {
+   "name": "MYF - Move Your Fit",
+   "url": "https://programmes.moveyourfit.com/",
+   "host": "programmes.moveyourfit.com",
+   "ads": 2,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "fait main"
+   ]
+  },
+  {
+   "name": "Fnac",
+   "url": "https://fnac.com/",
+   "host": "fnac.com",
+   "ads": 2,
+   "why": "HTTP 403",
+   "keywords": [
+    "éco-responsable",
+    "cadeau de noël"
+   ]
+  },
+  {
+   "name": "JD Sports",
+   "url": "https://jdsports.fr/",
+   "host": "jdsports.fr",
+   "ads": 2,
+   "why": "site injoignable",
+   "keywords": [
+    "livraison gratuite"
+   ]
+  },
+  {
+   "name": "JUNIQE",
+   "url": "https://www.juniqe.com/",
+   "host": "juniqe.com",
+   "ads": 2,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "HOKA",
+   "url": "https://hoka.com/",
+   "host": "hoka.com",
+   "ads": 2,
+   "why": "site injoignable",
+   "keywords": [
+    "retours gratuits"
+   ]
+  },
+  {
+   "name": "Merrell",
+   "url": "https://www.merrell.com/",
+   "host": "merrell.com",
+   "ads": 2,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "retours gratuits"
+   ]
+  },
+  {
+   "name": "Authentic Beauty Concept",
+   "url": "https://sephora.fr/",
+   "host": "sephora.fr",
+   "ads": 2,
+   "why": "HTTP 403",
+   "keywords": [
+    "cadeau de noël",
+    "coffret cadeau"
+   ]
+  },
+  {
+   "name": "Ralph Lauren",
+   "url": "https://ralphlauren.co.uk/",
+   "host": "ralphlauren.co.uk",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "livraison offerte"
+   ]
+  },
+  {
+   "name": "L'OCCITANE en Provence",
+   "url": "https://fr.loccitane.com/",
+   "host": "fr.loccitane.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "livraison offerte"
+   ]
+  },
+  {
+   "name": "IKEA",
+   "url": "https://www.ikea.com/",
+   "host": "ikea.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "nouvelle collection"
+   ]
+  },
+  {
+   "name": "Aigle",
+   "url": "https://aigle.com/",
+   "host": "aigle.com",
+   "ads": 1,
+   "why": "site injoignable",
+   "keywords": [
+    "made in france"
+   ]
+  },
+  {
+   "name": "Tom's Vintage Straps",
+   "url": "https://www.tomsvintagestraps.com/",
+   "host": "tomsvintagestraps.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "made in france"
+   ]
+  },
+  {
+   "name": "Mastercard",
+   "url": "https://seaontap.marketbridge.app/",
+   "host": "seaontap.marketbridge.app",
+   "ads": 1,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "code promo"
+   ]
+  },
+  {
+   "name": "Ria Money Transfer",
+   "url": "https://riamoneytransfer.com/",
+   "host": "riamoneytransfer.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "code promo"
+   ]
+  },
+  {
+   "name": "Pelago",
+   "url": "https://www.pelago.com/",
+   "host": "pelago.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "code promo"
+   ]
+  },
+  {
+   "name": "CLEOR",
+   "url": "https://cleor.com/",
+   "host": "cleor.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "boutique en ligne"
+   ]
+  },
+  {
+   "name": "Herdenkingsmunten.be",
+   "url": "https://herdenkingsmunten.be/",
+   "host": "herdenkingsmunten.be",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "boutique en ligne"
+   ]
+  },
+  {
+   "name": "Boutique Résine Epoxy",
+   "url": "https://boutique-resine-epoxy.fr/",
+   "host": "boutique-resine-epoxy.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "boutique en ligne"
+   ]
+  },
+  {
+   "name": "Chronodrive",
+   "url": "https://chronodrive.com/",
+   "host": "chronodrive.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "fabriqué en france"
+   ]
+  },
+  {
+   "name": "Lashilé Beauty",
+   "url": "https://urls.fr/",
+   "host": "urls.fr",
+   "ads": 1,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "fabriqué en france"
+   ]
+  },
+  {
+   "name": "Uber",
+   "url": "https://uber.com/",
+   "host": "uber.com",
+   "ads": 1,
+   "why": "HTTP 406",
+   "keywords": [
+    "commandez"
+   ]
+  },
+  {
+   "name": "Santéllia",
+   "url": "https://www.santellia.com/",
+   "host": "santellia.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "offre limitée"
+   ]
+  },
+  {
+   "name": "Tente Hussarde - NaïtUp",
+   "url": "https://naitup.com/",
+   "host": "naitup.com",
+   "ads": 1,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "fabrication française"
+   ]
+  },
+  {
+   "name": "Bell’anesse En Provence",
+   "url": "https://bell-anesse-en-provence.fr/",
+   "host": "bell-anesse-en-provence.fr",
+   "ads": 1,
+   "why": "HTTP 426",
+   "keywords": [
+    "marque française"
+   ]
+  },
+  {
+   "name": "DODO France",
+   "url": "https://dodo.fr/",
+   "host": "dodo.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "savoir-faire français"
+   ]
+  },
+  {
+   "name": "Akabeko.restaurant",
+   "url": "https://akabekorestaurant.com/",
+   "host": "akabekorestaurant.com",
+   "ads": 1,
+   "why": "HTTP 502",
+   "keywords": [
+    "savoir-faire français"
+   ]
+  },
+  {
+   "name": "Poppins",
+   "url": "https://info.poppins.io/",
+   "host": "info.poppins.io",
+   "ads": 1,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "conçu en france"
+   ]
+  },
+  {
+   "name": "Miracles.my",
+   "url": "https://miracles.my/",
+   "host": "miracles.my",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "conçu en france"
+   ]
+  },
+  {
+   "name": "Santé et Vitalité",
+   "url": "https://try.evolve-paris.fr/",
+   "host": "try.evolve-paris.fr",
+   "ads": 1,
+   "why": "HTTP 404",
+   "keywords": [
+    "fait main"
+   ]
+  },
+  {
+   "name": "Helen Phifer",
+   "url": "https://booklinker.com/",
+   "host": "mybook.to",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "fait main"
+   ]
+  },
+  {
+   "name": "iDOGI",
+   "url": "https://www.idogi.com/",
+   "host": "idogi.com",
+   "ads": 1,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "artisanal"
+   ]
+  },
+  {
+   "name": "La Redoute",
+   "url": "https://laredoute.fr/",
+   "host": "laredoute.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "artisanal"
+   ]
+  },
+  {
+   "name": "GrutBrushes Artisanal Photoshop Brushes",
+   "url": "https://go.grutbrushes.com/",
+   "host": "go.grutbrushes.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "artisanal"
+   ]
+  },
+  {
+   "name": "Tilfi Banaras - तिल्फ़ी",
+   "url": "https://tilfi.com/",
+   "host": "tilfi.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "artisanal"
+   ]
+  },
+  {
+   "name": "Ensar Oud",
+   "url": "https://www.ensaroud.com/",
+   "host": "ensaroud.com",
+   "ads": 1,
+   "platform": "WooCommerce",
+   "why": "pas francophone",
+   "keywords": [
+    "artisanal"
+   ]
+  },
+  {
+   "name": "The Thinking Traveller",
+   "url": "https://www.thethinkingtraveller.com/",
+   "host": "thethinkingtraveller.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "artisanal"
+   ]
+  },
+  {
+   "name": "Baobab Collection",
+   "url": "https://eu.baobabcollection.com/",
+   "host": "eu.baobabcollection.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "artisanal"
+   ]
+  },
+  {
+   "name": "Recyclivre",
+   "url": "https://recyclivre.com/",
+   "host": "recyclivre.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "éco-responsable"
+   ]
+  },
+  {
+   "name": "ilévia",
+   "url": "https://ilevia.fr/",
+   "host": "ilevia.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "nouveauté"
+   ]
+  },
+  {
+   "name": "Cat Construction",
+   "url": "https://www.cat.com/",
+   "host": "cat.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "nouveauté"
+   ]
+  },
+  {
+   "name": "Le Coin des Barons TCG",
+   "url": "https://lecoindesbarons.com/",
+   "host": "lecoindesbarons.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "édition limitée"
+   ]
+  },
+  {
+   "name": "GQ France",
+   "url": "https://house.suntory.com/",
+   "host": "house.suntory.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "édition limitée"
+   ]
+  },
+  {
+   "name": "Sopalin",
+   "url": "https://sopalin.fr/",
+   "host": "sopalin.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "édition limitée"
+   ]
+  },
+  {
+   "name": "Nixon",
+   "url": "https://fr.nixon.com/",
+   "host": "fr.nixon.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "édition limitée"
+   ]
+  },
+  {
+   "name": "Kérastase",
+   "url": "https://kerastase.fr/",
+   "host": "kerastase.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "édition limitée"
+   ]
+  },
+  {
+   "name": "THEM",
+   "url": "https://them.fr/",
+   "host": "them.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "précommande"
+   ]
+  },
+  {
+   "name": "Nintendo",
+   "url": "https://www.nintendo.com/",
+   "host": "nintendo.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "précommande"
+   ]
+  },
+  {
+   "name": "Joolz",
+   "url": "https://www.joolz.com/",
+   "host": "joolz.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "précommande"
+   ]
+  },
+  {
+   "name": "HarvestRight",
+   "url": "https://harvestright.com/",
+   "host": "harvestright.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "livraison gratuite"
+   ]
+  },
+  {
+   "name": "Ray-Ban",
+   "url": "https://ray-ban.com/",
+   "host": "ray-ban.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "livraison gratuite"
+   ]
+  },
+  {
+   "name": "La boutique du bâton",
+   "url": "https://la-boutique-du-baton.com/",
+   "host": "la-boutique-du-baton.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "Boutique Magique",
+   "url": "https://boutique-magique.fr/",
+   "host": "boutique-magique.fr",
+   "ads": 1,
+   "why": "HTTP 307",
+   "keywords": [
+    "frais de port offerts"
+   ]
+  },
+  {
+   "name": "Running Warehouse Europe",
+   "url": "https://runningwarehouse.fr/",
+   "host": "runningwarehouse.fr",
+   "ads": 1,
+   "why": "site injoignable",
+   "keywords": [
+    "retours gratuits"
+   ]
+  },
+  {
+   "name": "Zalando fr",
+   "url": "https://zalando.fr/",
+   "host": "zalando.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "retours gratuits"
+   ]
+  },
+  {
+   "name": "IL MAKIAGE",
+   "url": "https://ilmakiage.fr/",
+   "host": "ilmakiage.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "retours gratuits"
+   ]
+  },
+  {
+   "name": "Cache Cache",
+   "url": "https://cache-cache.fr/",
+   "host": "cache-cache.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "retours gratuits"
+   ]
+  },
+  {
+   "name": "Kindred Press",
+   "url": "https://www.kindredpress.com/",
+   "host": "kindredpress.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "idée cadeau"
+   ]
+  },
+  {
+   "name": "Book by Anyone",
+   "url": "https://www.bookbyanyone.com/",
+   "host": "bookbyanyone.com",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "idée cadeau"
+   ]
+  },
+  {
+   "name": "FAGUO",
+   "url": "https://faguo-store.com/",
+   "host": "faguo-store.com",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "idée cadeau"
+   ]
+  },
+  {
+   "name": "MATY",
+   "url": "https://maty.com/",
+   "host": "maty.com",
+   "ads": 1,
+   "why": "site injoignable",
+   "keywords": [
+    "idée cadeau"
+   ]
+  },
+  {
+   "name": "Éditions Schmidt",
+   "url": "https://www.switchy.io/",
+   "host": "hi.switchy.io",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "idée cadeau"
+   ]
+  },
+  {
+   "name": "Callie France",
+   "url": "https://fr.callie.com/",
+   "host": "fr.callie.com",
+   "ads": 1,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "cadeau de noël"
+   ]
+  },
+  {
+   "name": "Tiffany & Co.",
+   "url": "https://tiffany.fr/",
+   "host": "tiffany.fr",
+   "ads": 1,
+   "why": "HTTP 403",
+   "keywords": [
+    "cadeau de noël"
+   ]
+  },
+  {
+   "name": "Unik Journal",
+   "url": "https://unikjournal.com/",
+   "host": "unikjournal.com",
+   "ads": 1,
+   "platform": "Shopify",
+   "why": "pas francophone",
+   "keywords": [
+    "cadeau de noël"
+   ]
+  },
+  {
+   "name": "Victoria’s Secret France",
+   "url": "https://www.victoriassecret.com/",
+   "host": "fr.victoriassecret.com",
+   "ads": 1,
+   "platform": null,
+   "why": "pas une boutique",
+   "keywords": [
+    "coffret cadeau"
+   ]
+  },
+  {
+   "name": "Lindt",
+   "url": "https://lindt.fr/",
+   "host": "lindt.fr",
+   "ads": 1,
+   "why": "HTTP 406",
+   "keywords": [
+    "coffret cadeau"
+   ]
+  },
+  {
+   "name": "LetsFamily.ch",
+   "url": "https://club.letsfamily.ch/",
+   "host": "club.letsfamily.ch",
+   "ads": 1,
+   "platform": "Magento",
+   "why": "pas francophone",
+   "keywords": [
+    "coffret cadeau"
+   ]
+  }
+ ]
+}
